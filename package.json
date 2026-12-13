@@ -9,6 +9,8 @@
     "@aws-sdk/client-secrets-manager": "^3.1045.0",
     "@types/mjml": "^5.0.0",
     "aws-lambda": "^1.0.7",
+    "basic-ftp": "^6.2.6",
+    "fast-xml-parser": "5.7.2",
     "handlebars": "^4.7.9",
     "lemmy-js-client": "^0.20.0-alpha.1",
     "mjml": "^5.2.0",
@@ -25,6 +27,7 @@
     "@types/showdown": "^2.0.6"
   },
   "scripts": {
-    "start": "node -r ts-node/register src/index.ts"
+    "start": "node -r ts-node/register src/index.ts",
+    "test": "node -r ts-node/register --test src/modules/weather/index.test.ts"
   }
 }
