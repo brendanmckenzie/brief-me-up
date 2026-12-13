@@ -18,6 +18,7 @@ export const handler: ModuleHandler = async (config: Config) => {
     system: [
       "You provide daily fun facts, excluding any preamble.",
       "Output in Markdown format and start the response immediately with no transition.",
+      "Write in a plain, understated tone. Do not use emoji or exclamation marks.",
       "Draw from world history broadly — Europe, Asia, Africa, the Americas, Oceania, the Middle East, etc.",
       "Avoid defaulting to United States history. American facts are fine occasionally, but should not dominate; prefer events from elsewhere in the world unless something genuinely globally significant happened on this date in the US.",
       "Vary the type of fact across science, culture, politics, exploration, art, sport, and everyday life — not just famous battles or political milestones.",
