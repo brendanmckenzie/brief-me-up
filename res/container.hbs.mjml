@@ -1,7 +1,7 @@
 <mjml>
   <mj-head>
     <mj-title>Brief Me Up</mj-title>
-    <mj-preview>Weather, headlines, workout, word and fact for {{date}}</mj-preview>
+    <mj-preview>Weather, headlines, word, fact and workout for {{date}}</mj-preview>
     <mj-attributes>
       <mj-all font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"></mj-all>
       <mj-text font-weight="400" font-size="15px" color="#222222" line-height="23px" padding="0"></mj-text>
@@ -61,20 +61,6 @@
       </mj-column>
     </mj-section>
 
-    <!-- Workout -->
-    <mj-section padding="0 24px">
-      <mj-column>
-        <mj-divider border-width="1px" border-color="#e5e5e5" padding="24px 0"></mj-divider>
-        <mj-text font-size="12px" font-weight="600" color="#767676" padding="0 0 10px">
-          Workout
-          &nbsp;<a href="{{data.workout.url}}" style="color:#767676; font-weight:400;">View online</a>
-        </mj-text>
-        <mj-text>
-          {{md data.workout.body}}
-        </mj-text>
-      </mj-column>
-    </mj-section>
-
     <!-- Word of the day -->
     <mj-section padding="0 24px">
       <mj-column>
@@ -97,6 +83,20 @@
         </mj-text>
         <mj-text>
           {{md data.fact.body}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Workout -->
+    <mj-section padding="0 24px">
+      <mj-column>
+        <mj-divider border-width="1px" border-color="#e5e5e5" padding="24px 0"></mj-divider>
+        <mj-text font-size="12px" font-weight="600" color="#767676" padding="0 0 10px">
+          Workout
+          &nbsp;<a href="{{data.workout.url}}" style="color:#767676; font-weight:400;">View online</a>
+        </mj-text>
+        <mj-text>
+          {{md data.workout.body}}
         </mj-text>
       </mj-column>
     </mj-section>
